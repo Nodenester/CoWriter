@@ -1,0 +1,26 @@
+{
+    "manifest_version": 3,
+    "name": "Login Test",
+    "description": "Pls work",
+    "version": "1.0",
+    "permissions": [ "activeTab", "clipboardWrite", "tabs" ],
+    "host_permissions": [ "<all_urls>" ],
+    "background": {
+      "service_worker": "background.js"
+    },
+    "commands": {
+      "modify_text": {
+        "suggested_key": {
+          "default": "Ctrl+B"
+        },
+        "description": "Modify the text"
+      }
+    },
+    "action": {
+      "default_popup": "popup.html"
+    },
+
+      "content_security_policy": {
+        "extension_pages": "script-src 'self' https://apis.google.com https://www.gstatic.com; object-src 'self'"
+       }
+    }

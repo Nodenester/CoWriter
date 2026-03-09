@@ -1,0 +1,35 @@
+{
+  "name": "Linkeeper Chrome Extension",
+  "description": "Achieve current web link to Linkeeper fast",
+  "version": "1.0",
+  "manifest_version": 3,
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "serviceWorker/background.js"
+  },
+  "permissions": [
+    "tabs",
+    "scripting",
+    "activeTab",
+    "identity"
+  ],
+  "action": {
+    "default_popup": "view/popup/popup.html",
+    "default_icon": {
+      
+    }
+  },
+  "icons": {
+        
+  },
+  "oauth2": {
+    "client_id": "<Your Client Id>",
+    "scopes": [
+      "https://www.googleapis.com/auth/userinfo.email",
+      "https://www.googleapis.com/auth/userinfo.profile"
+    ]
+  },
+  "key": "YOUR_CHROME_EXTENSION_KEY"
+}

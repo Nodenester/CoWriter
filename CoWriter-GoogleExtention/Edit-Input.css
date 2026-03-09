@@ -1,0 +1,25 @@
+body, input {
+    font-family: arial;
+    font-size: 14px;
+}
+
+.editable {
+    position: relative;
+}
+
+    .editable::after {
+        position: absolute;
+        top:0px;
+        left:0px;
+        margin:var(--margin, 0px 0px);
+        content: attr(data-placeholder);
+        pointer-events: none;
+        opacity: 0.5;
+        z-index: 1;
+        line-height: 1.5;
+        padding: var(--padding, 0.375rem 0.75rem);
+
+    }
+
+
+
